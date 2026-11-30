@@ -5,3 +5,5 @@ db.sql
 node_modules/
 
 !imp.log
+
+open.html
