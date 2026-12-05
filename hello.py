@@ -5,3 +5,5 @@ print(os.getcwd())
 
 import sys
 import time
+
+print("Testing Git Stash, to be work")
